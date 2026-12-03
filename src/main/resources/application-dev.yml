@@ -6,3 +6,8 @@ spring:
     placeholders:
       platform_default_fee_bps: 150
 
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,flyway
