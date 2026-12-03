@@ -1,7 +1,7 @@
-INSERT INTO accounts (id, full_name, email, document_number, status)
+INSERT INTO accounts (id, first_name, last_name, email, document_number, status)
 VALUES
-    ('22222222-2222-2222-2222-222222222201', 'Alice Ferreira', 'alice@finledger.dev', '12345678901', 'ACTIVE'),
-    ('22222222-2222-2222-2222-222222222202', 'Bruno Oliveira', 'bruno@finledger.dev', '98765432100', 'ACTIVE')
+    ('22222222-2222-2222-2222-222222222201', 'Alice', 'Ferreira', 'alice@finledger.dev', '12345678901', 'ACTIVE'),
+    ('22222222-2222-2222-2222-222222222202', 'Bruno', 'Oliveira', 'bruno@finledger.dev', '98765432100', 'ACTIVE')
 ON CONFLICT (email) DO NOTHING;
 
 INSERT INTO wallets (id, account_id, currency, balance_cents)
