@@ -1,0 +1,2 @@
+ALTER TABLE lab_items
+    ADD COLUMN sku VARCHAR(50);

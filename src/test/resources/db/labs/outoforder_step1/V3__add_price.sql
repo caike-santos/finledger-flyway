@@ -1,0 +1,2 @@
+ALTER TABLE lab_items
+    ADD COLUMN price_cents BIGINT NOT NULL DEFAULT 0;
